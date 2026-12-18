@@ -49,7 +49,7 @@ export const contact = {
   email: 'torontoaerosport@yahoo.ca',
   people: ['Bill Bryan', 'Manny Morales', 'Harpreet Walia'],
   flyingAt: 'Stouffville, Ontario',
-  officeAddress: '31 Cobbler Crescent, Markham, ON L3P 6P4',   // CHECK: office or mailing address?
+  officeAddress: '13282 Ninth Line, Whitchurch-Stouffville, ON L4A 3C7, Canada',   // CHECK: office or mailing address?
 };
 
 // Who is told when a student sends flying time for sign-off. WhatsApp number: digits only, with the country code.

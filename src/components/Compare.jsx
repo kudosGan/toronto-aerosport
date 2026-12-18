@@ -5,7 +5,7 @@ import './Compare.css';
 const cols = ['Ultralight Permit', 'Recreational Permit', 'Private Licence'];
 const rows = [
   { label: 'Least flying time', vals: ['10 hours', '25 hours', '45 hours'] },
-  { label: 'Youngest age', vals: ['16', '16', '17'] },
+  { label: 'Youngest age', vals: ['14 to start, 16 for permit', '16', '17'] },
   { label: 'Medical', vals: ['Simple self-declaration', 'Category 1, 3 or 4', 'Category 1 or 3'] },
   { label: 'Training cost', vals: ['Lowest', 'Higher', 'Highest'], hot: true },
 ];
